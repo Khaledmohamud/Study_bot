@@ -1,0 +1,33 @@
+# Virtual environments
+my-env/
+venv/
+.env/
+
+# Bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temporary data
+*.log
+logs/
+*.tmp
+
+# Data and uploads
+data/
+uploads/
+embeddings/
+
+# System files
+.DS_Store
+
+# Checkpoints and models
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.zip
+*.tar
+*.gz

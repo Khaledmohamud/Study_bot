@@ -1,0 +1,182 @@
+{
+  "main": {
+    "id": "fc134e71264de401",
+    "type": "split",
+    "children": [
+      {
+        "id": "0d4b787f590a9eb8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c190d73e8a01773",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "October_7.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "October_7"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "875f4321f753dc9f",
+    "type": "split",
+    "children": [
+      {
+        "id": "31c0da88f34b0462",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abc586bd043038f6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3fb2a0fe63e49df1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "323cec00ed97d31f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "235012c5c03019bd",
+    "type": "split",
+    "children": [
+      {
+        "id": "c659c59e29d5cb7b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "805f996f88def351",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "chatbot_eval.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for chatbot_eval"
+            }
+          },
+          {
+            "id": "bdcb428341c8b884",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "chatbot_eval.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from chatbot_eval"
+            }
+          },
+          {
+            "id": "31b5a4fd3cec8791",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0dfa790a906fe909",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "chatbot_eval.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of chatbot_eval"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "7c190d73e8a01773",
+  "lastOpenFiles": [
+    "chatbot_eval.md",
+    "Untitled.canvas",
+    "Untitled 1.base",
+    "Untitled.md",
+    "Untitled",
+    "chatbot_eval_baseline.md",
+    "Untitled.base"
+  ]
+}

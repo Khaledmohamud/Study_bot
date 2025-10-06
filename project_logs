@@ -1,0 +1,36 @@
+
+___ Project Timeline ___
+
+__ Phase 1: Infrastructure Development __
+
+(1.1) - Folder structuring [set up the infrastructure of directories, files and dependancies](Target: have a clean env) /✅/
+(1.2) - File parser development [The development of this is to go through every text based file and extract the text](Target: fully extracted text files)/✅/
+(1.3) - Config.py development [The development of a system to contain all paths](Target: centralised settings)/✅/
+(1.4) - Embedder.py development [Turns the text chunks to vectors](Target: Vectors from text chunks)/✅/
+(1.5) - Indexer.py [Build a FAISS index + save it too] (Target: Efficient Vector DB)/✅/
+(1.6) - Main.py [Final Pipeline](Target: One click build Pipeline)//
+
+__ Phase 2: Query DB Development __
+
+(2.1) Query.py [ Embed questions, search DB](Target: It should return the Top-K Result)/✅/
+(2.2) Main.py [allow the user to query the database](Target: A CLI interface)//
+(2.3) Add metadata saving(Target: Traceable result)//
+
+__Phase 3: Quality and Prfomance Testing__
+
+(3.1) Chunk Splitting logic(e.g 300-500 words) (Target: Cleaner Chunks)//
+(3.2) Optional!!!: use quantized model/ONYX (Target: use less RAM)//
+(3.3) Optional!!!: export to Chroma (Target: This would then create room for expansion, with new entries to the DB)//
+
+__ Phase 4:  RAG Chatbot & Evaluation __
+
+(4.1) RAG LLM pipline [combine LLM(Phi3 + vector DB)] (Target: Semantic, grounded responses)/✅/
+(4.2) Chatbot UI [make use of Streamlit] (Target: User friendly interface)/✅/
+(4.3) Summarization & direct document understanding (Target: the user can get summaries)/✅/
+(4.4) Test.py [Benchmark of the overall project](Target: evaluate DB performance in terms of speed and quality)//
+
+__Phase 5{OPTIONAL}: extra additions __
+
+(5.1) VOSK integration [add VOSK for Voice to Text](Target: The speech should turn into text)//
+(5.2) Zonos Zyphra integration [ Add Zyphra for Text to Speech](Target: The voice should sound normal)//
+(5.3) modify the database to seperate between subjects[ this is to give the model specialised access depending on what the student wants to do](Target: the DB should be modified to a point where a user can pic specialised chats)//
